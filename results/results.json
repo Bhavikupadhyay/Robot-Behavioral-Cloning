@@ -1,0 +1,183 @@
+{
+    "ant": {
+        "expert_return": 4681.891,
+        "results" : [
+            {
+                "lr": 1e-5,
+                "avg_return": 921.480,
+                "std_return": 3.676
+            },
+            {
+                "lr": 5e-5,
+                "avg_return": 906.179,
+                "std_return": 5.618
+            },
+            {
+                "lr": 1e-4,
+                "avg_return": 772.734,
+                "std_return": 4.457
+            }, 
+            {
+                "lr": 5e-4,
+                "avg_return": 824.399, 
+                "std_return": 121.740
+            },
+            {
+                "lr": 1e-3,
+                "avg_return": 2827.454,
+                "std_return": 1706.475
+            },
+            {
+                "lr": 5e-3,
+                "avg_return": 3933.052,
+                "std_return": 1588.330
+            }, 
+            {
+                "lr": 1e-2,
+                "avg_return": 4654.485,
+                "std_return": 97.317
+            },
+            {
+                "lr": 5e-2,
+                "avg_return": 2074.270,
+                "std_return": 1351.200
+            }
+
+        ]
+    },
+    "walker2d" : {
+        "expert_return" : 5383.310,
+        "results" : [
+            {
+                "lr": 1e-5,
+                "avg_return": 1.608,
+                "std_return": 0.545
+            },
+            {
+                "lr": 5e-5,
+                "avg_return": 1.343,
+                "std_return": 0.100
+            },
+            {
+                "lr": 1e-4,
+                "avg_return": 4.772,
+                "std_return": 0.306
+            },
+            {
+                "lr": 5e-4,
+                "avg_return": 200.330,
+                "std_return": 3.035
+            },
+            {
+                "lr": 1e-3,
+                "avg_return": 66.845,
+                "std_return": 91.799
+            },
+            {
+                "lr": 5e-3,
+                "avg_return": 919.562,
+                "std_return": 530.170
+            },
+            {
+                "lr": 1e-2,
+                "avg_return": 350.981,
+                "std_return": 268.823
+            },
+            {
+                "lr": 5e-2,
+                "avg_return": 241.819,
+                "std_return": 68.934
+            }
+        ]
+    },
+    "hopper" : {
+        "expert_return" : 3717.512,
+        "results" : [
+            {
+                "lr": 1e-5,
+                "avg_return": 101.488,
+                "std_return": 3.856
+            },
+            {
+                "lr": 5e-5,
+                "avg_return": 79.418,
+                "std_return": 1.177
+            },
+            {
+                "lr": 1e-4,
+                "avg_return": 131.630,
+                "std_return": 14.253
+            },
+            {
+                "lr": 5e-4,
+                "avg_return": 433.324,
+                "std_return": 268.038
+            },
+            {
+                "lr": 1e-3,
+                "avg_return": 677.994,
+                "std_return": 160.625
+            },
+            {
+                "lr": 5e-3,
+                "avg_return": 1155.554,
+                "std_return": 193.978
+            },
+            {
+                "lr": 1e-2,
+                "avg_return": 748.711,
+                "std_return": 82.546
+            },
+            {
+                "lr": 5e-2,
+                "avg_return": 210.440,
+                "std_return": 23.413
+            }
+        ]
+    }, 
+    "halfCheetah" : {
+        "expert_return" : 4034.799,
+        "results" : [
+            {
+                "lr": 1e-5,
+                "avg_return": 776.346,
+                "std_return": 37.802
+            },
+            {
+                "lr": 5e-5,
+                "avg_return": 1737.399,
+                "std_return": 193.741
+            },
+            {
+                "lr": 1e-4,
+                "avg_return": 1824.856,
+                "std_return": 131.191
+            },
+            {
+                "lr": 5e-4,
+                "avg_return": 2629.115,
+                "std_return": 199.357
+            },
+            {
+                "lr": 1e-3,
+                "avg_return": 3506.654,
+                "std_return": 207.868
+            },
+            {
+                "lr": 5e-3,
+                "avg_return": 4069.850,
+                "std_return": 106.813
+            },
+            {
+                "lr": 1e-2,
+                "avg_return": 4036.559,
+                "std_return": 91.510
+            },
+            {
+                "lr": 5e-2,
+                "avg_return": 3521.321,
+                "std_return": 120.097
+            }
+        ]
+    }
+}
